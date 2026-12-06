@@ -6,7 +6,7 @@ A white paper by Swetha Gunti (December 2026).
 
 ## Authorship
 
-The original idea of using AI to fix the problems social media has caused, including the seven interventions below and the goal of replacing mindless scrolling with intent-based use, is my own. AI assistance (Claude, by Anthropic) was used to research sources, draft and put together this white paper, and build the MindfulFeed prototype described in it.
+The original idea of using AI to fix the problems social media is mine, including the seven interventions below and the goal of replacing mindless scrolling with intent-based use, is my own. AI assistance (Claude, by Anthropic) was used to research sources, draft and put together this white paper, and build the MindfulFeed prototype described in it.
 
 ## Abstract
 
